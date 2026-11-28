@@ -1,16 +1,24 @@
+<div align="center">
+
+<img src="docs/images/omakase-icon.svg" width="96" height="96" alt="Omakase icon" />
+
 # Omakase
 
-> お任せ means "I'll leave it to the chef."
+**A stateless, Bring-Your-Own-Key (BYOK) anime sommelier. お任せ ("I'll leave it to the chef.")**
+
+[![MIT License](https://img.shields.io/badge/license-MIT-FF3B5C?style=flat-square)](LICENSE)
+[![Python 3.10+](https://img.shields.io/badge/Python-3.10%2B-3776AB?style=flat-square)](https://www.python.org/downloads/)
+[![Container](https://img.shields.io/badge/ghcr.io-jhinxdev%2Fomakase-2496ED?style=flat-square&logo=docker&logoColor=white)](https://github.com/JhinxDev/omakase/pkgs/container/omakase)
+[![Latest Release](https://img.shields.io/github/v/release/JhinxDev/omakase?style=flat-square&color=7C5CFF)](https://github.com/JhinxDev/omakase/releases/latest)
+[![CI](https://github.com/JhinxDev/omakase/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/JhinxDev/omakase/actions/workflows/ci.yml)
+
+[Try the Public Counter](https://omakase.jhinx.dev) · [Case Study](https://jhinx.dev/projects/omakase) · [Omakase Plus](https://github.com/JhinxDev/omakase-plus) · [Releases](https://github.com/JhinxDev/omakase/releases/latest) · [jhinx.dev](https://jhinx.dev)
+
+</div>
+
+---
 
 Omakase is a stateless, Bring-Your-Own-Key (BYOK) anime sommelier. It pairs your scored watch history with a short description of your taste, then asks a model you choose to prepare a focused tasting menu with a reason for every pick.
-
-[Try the public counter](https://omakase.jhinx.dev) · [Read the case study](https://jhinx.dev/projects/omakase) · [Visit jhinx.dev](https://jhinx.dev)
-
-[![CI](https://github.com/JhinxDev/omakase/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/JhinxDev/omakase/actions/workflows/ci.yml)
-[![Release](https://img.shields.io/github/v/release/JhinxDev/omakase)](https://github.com/JhinxDev/omakase/releases/latest)
-[![Container](https://img.shields.io/badge/ghcr.io-jhinxdev%2Fomakase-2496ED?logo=docker&logoColor=white)](https://github.com/JhinxDev/omakase/pkgs/container/omakase)
-[![Python](https://img.shields.io/badge/python-3.10%2B-blue.svg)](https://www.python.org/downloads/)
-[![License: MIT](https://img.shields.io/badge/license-MIT-purple.svg)](LICENSE)
 
 ![Omakase Midnight Izakaya Atelier counter](docs/images/omakase-counter-v2.png)
 
