@@ -117,9 +117,7 @@ for (const name of ["server.py", "templates/index.html"]) {
       ? { executablePath: process.env.OMAKASE_QA_BROWSER_EXECUTABLE }
       : process.env.OMAKASE_QA_BROWSER_CHANNEL
         ? { channel: process.env.OMAKASE_QA_BROWSER_CHANNEL }
-        : process.platform === "win32"
-          ? { channel: "msedge" }
-          : {}),
+        : {}),
   });
   try {
     for (const [width, motion] of [
