@@ -1,24 +1,32 @@
-<div align="center">
+<p align="center">
+  <img src="docs/images/omakase-icon.svg" width="88" height="88" alt="Omakase icon" />
+</p>
 
-<img src="docs/images/omakase-icon.svg" width="96" height="96" alt="Omakase icon" />
+<h1 align="center">Omakase</h1>
 
-# Omakase
+<p align="center">
+  <strong>A stateless, Bring-Your-Own-Key (BYOK) anime sommelier. お任せ ("I'll leave it to the chef.")</strong>
+</p>
 
-**A stateless, Bring-Your-Own-Key (BYOK) anime sommelier. お任せ ("I'll leave it to the chef.")**
+<p align="center">
+  <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-FF3B5C?style=flat-square" alt="MIT License" /></a>
+  <a href="https://github.com/JhinxDev/omakase/releases/latest"><img src="https://img.shields.io/github/v/release/JhinxDev/omakase?style=flat-square&color=7C5CFF" alt="Latest Release" /></a>
+  <a href="https://www.python.org/downloads/"><img src="https://img.shields.io/badge/Python-3.10%2B-3776AB?style=flat-square" alt="Python 3.10+" /></a>
+  <a href="https://github.com/JhinxDev/omakase/actions/workflows/ci.yml"><img src="https://github.com/JhinxDev/omakase/actions/workflows/ci.yml/badge.svg?branch=main" alt="CI" /></a>
+  <a href="https://github.com/JhinxDev/omakase/pkgs/container/omakase"><img src="https://img.shields.io/badge/ghcr.io-jhinxdev%2Fomakase-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Container" /></a>
+</p>
 
-[![MIT License](https://img.shields.io/badge/license-MIT-FF3B5C?style=flat-square)](LICENSE)
-[![Python 3.10+](https://img.shields.io/badge/Python-3.10%2B-3776AB?style=flat-square)](https://www.python.org/downloads/)
-[![Container](https://img.shields.io/badge/ghcr.io-jhinxdev%2Fomakase-2496ED?style=flat-square&logo=docker&logoColor=white)](https://github.com/JhinxDev/omakase/pkgs/container/omakase)
-[![Latest Release](https://img.shields.io/github/v/release/JhinxDev/omakase?style=flat-square&color=7C5CFF)](https://github.com/JhinxDev/omakase/releases/latest)
-[![CI](https://github.com/JhinxDev/omakase/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/JhinxDev/omakase/actions/workflows/ci.yml)
+<p align="center">
+  <a href="https://omakase.jhinx.dev">Try the Public Counter</a> ·
+  <a href="#run-it-yourself">Run It Yourself</a> ·
+  <a href="#mcp-server">MCP Server</a> ·
+  <a href="https://jhinx.dev/projects/omakase">Case Study</a> ·
+  <a href="https://github.com/JhinxDev/omakase-plus">Omakase Plus</a> ·
+  <a href="https://jhinx.dev">jhinx.dev</a> ·
+  <a href="CHANGELOG.md">Changelog</a>
+</p>
 
-[Try the Public Counter](https://omakase.jhinx.dev) · [Case Study](https://jhinx.dev/projects/omakase) · [Omakase Plus](https://github.com/JhinxDev/omakase-plus) · [Releases](https://github.com/JhinxDev/omakase/releases/latest) · [jhinx.dev](https://jhinx.dev)
-
-</div>
-
----
-
-Omakase is a stateless, Bring-Your-Own-Key (BYOK) anime sommelier. It pairs your scored watch history with a short description of your taste, then asks a model you choose to prepare a focused tasting menu with a reason for every pick.
+**Omakase** is a stateless, Bring-Your-Own-Key (BYOK) anime sommelier. It pairs your scored watch history with a short description of your taste, then asks a model you choose to prepare a focused tasting menu with a reason for every pick. You can run it yourself, including with a local Ollama or LM Studio model, or use the public counter with your own key. Built by a solo developer; report edge cases or bugs on [GitHub Issues](https://github.com/JhinxDev/omakase/issues).
 
 ![Omakase Midnight Izakaya Atelier counter](docs/images/omakase-counter-v2.png)
 
