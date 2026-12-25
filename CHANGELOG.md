@@ -4,6 +4,8 @@ All notable changes to Omakase are documented in this file.
 
 ## Unreleased
 
+- **Dependency floors and README header**: raised the minimum versions of `httpx` (0.29.0), `pydantic` (2.14.4), `fastapi` (0.162.5), `uvicorn` (0.54.0), `pytest` (9.2.0), and `pytest-cov` (7.1.0), refreshed `uv.lock` to match, and moved the README to the shared public header layout.
+
 ## 2.2.0 - 2026-11-27
 
 - **Evergreen live model discovery without hardcoded UI models**: removed all hardcoded model names, versioned provider subtitles, and static starter lists from the web UI and `/api/backends` catalog; direct providers now guide guests to paste their key to load live `/models` (or type any model ID), OpenRouter auto-loads its public catalog without pinning stale models, and live discovery sorts purely dynamically by newest `created` timestamp and semantic version descending.
