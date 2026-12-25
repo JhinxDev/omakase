@@ -5,6 +5,7 @@ All notable changes to Omakase are documented in this file.
 ## Unreleased
 
 - **Dependency floors and README header**: raised the minimum versions of `httpx` (0.29.0), `pydantic` (2.14.4), `fastapi` (0.162.5), `uvicorn` (0.54.0), `pytest` (9.2.0), and `pytest-cov` (7.1.0), refreshed `uv.lock` to match, and moved the README to the shared public header layout.
+- **Browser check on Windows**: `tests/js/public_midnight_qa.cjs` now uses Playwright's own Chromium, as on every other system, instead of starting the installed Edge. Set `OMAKASE_QA_BROWSER_CHANNEL` to pick another browser.
 
 ## 2.2.0 - 2026-11-27
 
